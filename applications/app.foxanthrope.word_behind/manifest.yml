@@ -1,0 +1,18 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Foxanthrope/word_behind.git
+    commit_sha: b4dc09d613159e9a81d7b3cc472c5cd54d638d37
+category: games
+short_description: "Party word game: the team sees the word on the back and makes the guesser at the front find it. 5 languages."
+description: "@CATALOG.md"
+changelog: "First release: 8 themes of 60 words (480 in all) in English, French, Spanish, German and Italian, timed rounds, word list and records per theme and language."
+screenshots:
+  - screenshots/front-11.png
+  - screenshots/front-9.png
+  - screenshots/front-14.png
+back_screenshots:
+  - screenshots/back-11.png
+  - screenshots/back-9.png
+  - screenshots/back-10.png
+  - screenshots/back-14.png
