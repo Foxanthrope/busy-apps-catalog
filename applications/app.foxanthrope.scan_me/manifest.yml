@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Foxanthrope/scan_me.git
-    commit_sha: 7ed288c463f73c33c4048055b28d4a339d97089d
+    commit_sha: f883d7a2477962638cb94ab6468b1a8597787f24
 category: utilities
 short_description: Share your Wi-Fi, links and contact card as QR codes on the back display.
 description: "@CATALOG.md"
