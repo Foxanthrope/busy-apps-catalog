@@ -1,0 +1,26 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Foxanthrope/werewolf.git
+    commit_sha: 4ce37d0ad52de595ae8a48732fb951194b6309af
+category: games
+short_description: "The werewolf party game, run by the bar: secret roles on the front, the night and day on the back. 5 languages."
+description: "@CATALOG.md"
+changelog: "First release: werewolves, seer, witch and hunter for 3 to 16 players, the official night order, the night's secrets kept by the bar until dawn, causes of death, in English, French, Spanish, German and Italian."
+screenshots:
+  - screenshots/front-role.png
+  - screenshots/front-seer.png
+  - screenshots/front-wolves.png
+  - screenshots/front-witch.png
+  - screenshots/front-death.png
+  - screenshots/front-winner.png
+back_screenshots:
+  - screenshots/back-menu.png
+  - screenshots/back-deal.png
+  - screenshots/back-night.png
+  - screenshots/back-wolves.png
+  - screenshots/back-witch.png
+  - screenshots/back-death.png
+  - screenshots/back-saved.png
+  - screenshots/back-vote.png
+  - screenshots/back-winner.png
