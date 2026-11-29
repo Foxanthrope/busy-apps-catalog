@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Foxanthrope/odd_one_out.git
-    commit_sha: 3cb0a321d9f60792748480f08ac4c2ef0bb175f6
+    commit_sha: d48cfce677e70fbe2a22693779345d14dd41432f
 category: games
 short_description: "Four party games where one player is not like the others: Impostor, Undercover, Spy and Wink Murder. 5 languages."
 description: "@CATALOG.md"
