@@ -1,0 +1,23 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Foxanthrope/greenhours.git
+    commit_sha: a9fb87b3221c518d86e62a633147cc64c2d358ff
+category: smart-home
+short_description: "When to run the dishwasher, the washer or charge the car: the cheapest, greenest hours from your power market."
+description: "@CATALOG.md"
+changelog: "First release: the next 24 hours of electricity prices and renewable share for 27 European countries, the best time to start each of your appliances, in English, French, Spanish, German and Italian."
+screenshots:
+  - screenshots/front-day.png
+  - screenshots/front-dishwasher.png
+  - screenshots/front-hour.png
+  - screenshots/front-car.png
+  - screenshots/front-green-day.png
+  - screenshots/front-green-dishwasher.png
+back_screenshots:
+  - screenshots/back-day.png
+  - screenshots/back-dishwasher.png
+  - screenshots/back-hour.png
+  - screenshots/back-car.png
+  - screenshots/back-green-day.png
+  - screenshots/back-green-dishwasher.png
