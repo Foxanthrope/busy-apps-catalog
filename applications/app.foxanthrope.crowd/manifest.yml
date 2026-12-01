@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Foxanthrope/crowd.git
-    commit_sha: 4ab7db1e78e2da6c5f14c3ce575397f5efb273ce
+    commit_sha: 9a1c7306de7ce2bb97a4223d27fd03603fb71f5d
 category: social
 short_description: "Live polls, a quiz with a leaderboard and a moderated message wall: guests scan the QR code and play from their phones."
 description: "@CATALOG.md"
