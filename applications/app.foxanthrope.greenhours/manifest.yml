@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Foxanthrope/greenhours.git
-    commit_sha: a9fb87b3221c518d86e62a633147cc64c2d358ff
+    commit_sha: 6426a25378217be2de3b0113a0b6f19866bd1dc8
 category: smart-home
 short_description: "When to run the dishwasher, the washer or charge the car: the cheapest, greenest hours from your power market."
 description: "@CATALOG.md"
