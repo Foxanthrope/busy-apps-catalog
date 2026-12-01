@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Foxanthrope/eartrainer.git
-    commit_sha: 3bce203d34697981541d2bdc536561728bb4b908
+    commit_sha: 1c985aea363f155c8b3490bd14f2dc5a5e891d17
 category: music
 short_description: "Ear training at your desk: the bar plays an interval or a chord, you name it with the wheel. Starts easy."
 description: "@CATALOG.md"
