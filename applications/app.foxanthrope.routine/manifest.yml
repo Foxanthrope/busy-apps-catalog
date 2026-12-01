@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Foxanthrope/routine.git
-    commit_sha: 9b51cae05770845016bf75576aaa2925f7ec030d
+    commit_sha: 416e9832657405b5fab3b895339891acf37161f6
 category: clocks
 short_description: "The morning and evening routine for young children: one step at a time, in pictures, with a bar that shrinks."
 description: "@CATALOG.md"
